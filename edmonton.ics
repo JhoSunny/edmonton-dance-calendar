@@ -9,23 +9,8 @@ X-WR-TIMEZONE:America/Edmonton
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ee19e6ba158c28c8603989e7@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
-SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
-DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
- nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
- dmonton-60f04d87ef537501-2026-12-06%3Aoccurrence\nOrganizer: https://etown
- salsa.com/classes/
-URL:https://dondebailamos.com/en/edmonton/events/sv-edmonton-60f04d87ef5375
- 01-2026-12-06%3Aoccurrence
-LOCATION:ETOWN SALSA Dance Studios · 10012-79 Ave NW\, Edmonton\, AB T6E 1
- R5\, Canada\, Edmonton
-DTSTART:20261206T180000Z
-DTEND:20261207T023000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:abadf21fd3547275ee8900ed@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -40,7 +25,7 @@ DTEND:20261208T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6f464d3e69307e4fd8e3a86d@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Bachata Tuesdays at The Public Exchange
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $10 general admission\; $5 students. Includes beginner-friend
@@ -58,7 +43,7 @@ DTEND:20261209T055900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c71a6ceba49d5b5200b3137c@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -73,7 +58,7 @@ DTEND:20261210T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2bc925a1e925df4f21166816@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:B. Zouk Vibes — Free Dance Lesson & Social
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: Free beginner Brazilian Zouk lesson 7:30–8:15 PM\, followed
@@ -89,7 +74,7 @@ DTEND:20261212T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:35a09e863bc3b1ae67ddbff5@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -104,7 +89,7 @@ DTEND:20261213T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:08572e52a442d4f2c642c840@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Feliz Navi-Dance — Christmas Pajama Party
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: See event page\nEvent: https://dondebailamos.com/en/edmonton/
@@ -118,7 +103,7 @@ DTEND:20261213T070000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b2c941dc9d3fca7494775067@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -133,7 +118,7 @@ DTEND:20261214T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:91224cfd80c9956016a4213d@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -148,7 +133,7 @@ DTEND:20261215T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3cfc0aa9748d61af677bdb69@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Bachata Tuesdays at The Public Exchange
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $10 general admission\; $5 students. Includes beginner-friend
@@ -166,7 +151,7 @@ DTEND:20261216T055900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8f2d30fbe0b65ac81726f3f6@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -181,7 +166,7 @@ DTEND:20261217T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9229c64fd5376dca4b49f6ea@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -196,7 +181,7 @@ DTEND:20261220T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ab656138cfd3c1f82107dcbc@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -211,7 +196,7 @@ DTEND:20261221T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e31f01d46baa866c1a43aa9a@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -226,7 +211,7 @@ DTEND:20261222T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7df05f3abb6dc7a0a6883e8a@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Bachata Tuesdays at The Public Exchange
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $10 general admission\; $5 students. Includes beginner-friend
@@ -244,7 +229,7 @@ DTEND:20261223T055900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:0d36ad54bcdb6c94e44e5c78@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -259,7 +244,7 @@ DTEND:20261224T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:83e9fa32623595fb7f765c43@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -274,7 +259,7 @@ DTEND:20261227T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:0bddb2c2bce942a14c7620ad@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -289,7 +274,7 @@ DTEND:20261228T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f084f51c2ec81b6339827c@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -304,7 +289,7 @@ DTEND:20261229T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:95893de82a8b5805ca7f1592@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Bachata Tuesdays at The Public Exchange
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $10 general admission\; $5 students. Includes beginner-friend
@@ -322,7 +307,7 @@ DTEND:20261230T055900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:19d7449204c9f665b1a54c54@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -337,7 +322,7 @@ DTEND:20261231T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5253f877dac0c3ccb0acb16c@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Midnight Magic — New Year’s Eve with Orquesta Son Romero
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $55 online or $65 at the door. Reserved tables including tick
@@ -352,7 +337,7 @@ DTEND:20270101T070000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9176eb03e05698b95e829e91@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -367,7 +352,7 @@ DTEND:20270103T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:85fd491e4809c1c173e0083b@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -382,7 +367,7 @@ DTEND:20270104T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3ca6cb2890db693e53475c0c@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -397,7 +382,7 @@ DTEND:20270105T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d0abe2e1943fc222402395ab@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -412,7 +397,7 @@ DTEND:20270107T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c6eb7bce568f51d44a015e5e@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -427,7 +412,7 @@ DTEND:20270110T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b3dec85d1c2fda29d74fda12@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -442,7 +427,7 @@ DTEND:20270111T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3c01c494bb8f7a78f56ee721@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Salsa’n’Skate – Sun Jan 10
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: Price not listed\nEvent: https://dondebailamos.com/en/edmonto
@@ -456,7 +441,7 @@ DTEND:20270110T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:abde895f8c2ed9667cecd488@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -471,7 +456,7 @@ DTEND:20270112T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dbab7791b59bfba026b32264@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -486,7 +471,7 @@ DTEND:20270114T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3bc6c2dff081989944585a25@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -501,7 +486,7 @@ DTEND:20270117T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:46534fc0c9a1d3ceea664d18@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
@@ -515,8 +500,23 @@ DTSTART:20270117T180000Z
 DTEND:20270118T023000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:617f27ac0038913c23f91262@unofficial-edmonton-dance-calendar
+DTSTAMP:20261207T095146Z
+SUMMARY:Etown Salsa – Salsa Lessons and Latin Dance Series
+DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
+ nCover/info: $15\nEvent: https://dondebailamos.com/en/edmonton/events/sv-e
+ dmonton-60f04d87ef537501-2027-01-18%3Aoccurrence\nOrganizer: https://etown
+ salsa.com/classes/
+URL:https://dondebailamos.com/en/edmonton/events/sv-edmonton-60f04d87ef5375
+ 01-2027-01-18%3Aoccurrence
+LOCATION:ETOWN SALSA Dance Studios · 10012-79 Ave NW\, Edmonton\, AB T6E 1
+ R5\, Canada\, Edmonton
+DTSTART:20270118T180000Z
+DTEND:20270119T023000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:d511e79c6171c9b4f6215229@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Bachata Tuesdays at The Public Exchange
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
  nCover/info: CAD10\; CAD5 for students. Includes 8–9:30 PM bachata lesso
@@ -533,7 +533,7 @@ DTEND:20270127T060000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:912d4422adda5d371ae43439@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Salsachata Valentines Dance Workshops Feb 13 – ETOWN Dance Studio
  s
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
@@ -550,7 +550,7 @@ DTEND:20270214T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8cdf883bc319ba0d6e9c25d0@unofficial-edmonton-dance-calendar
-DTSTAMP:20261206T211831Z
+DTSTAMP:20261207T095146Z
 SUMMARY:Latin Valentine’s Dance Workshop – Feb 14 – Parkdale Cromdale
   Hall
 DESCRIPTION:Unofficial feed. Confirm event information with the organizer.\
